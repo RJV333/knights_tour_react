@@ -1,0 +1,64 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.app__title {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.chess-board {
+  display: inline-flex;
+  flex-direction: column;
+  border: 2px solid #333;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.chess-board__row {
+  display: flex;
+}
+
+.chess-board__square {
+  width: 3.5rem;
+  height: 3.5rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.chess-board__square:focus {
+  outline: 2px solid #646cff;
+  outline-offset: -2px;
+}
+
+.knight {
+  font-size: 2.25rem;
+  line-height: 1;
+  user-select: none;
+}
+
+.chess-board__square--light {
+  background-color: #f0d9b5;
+}
+
+.chess-board__square--dark {
+  background-color: #b58863;
+}
+
+@media (min-width: 480px) {
+  .chess-board__square {
+    width: 4rem;
+    height: 4rem;
+  }
+  .knight {
+    font-size: 2.5rem;
+  }
+}
